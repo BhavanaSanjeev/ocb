@@ -1,0 +1,9 @@
+[
+  {
+    "name": "ION Claro Android TV",
+    "version": "9.9.9",
+    "build": "99999",
+    "file": "https://example.com/ion-9.9.9-99999.apk",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+]
